@@ -1,0 +1,46 @@
+name: Bug report
+description: Report a problem in Learning Paths.
+body:
+- type: markdown
+  attributes:
+    value: Use synthetic examples. Omit personal data, secrets and private links.
+- type: dropdown
+  id: area
+  attributes:
+    label: Affected area
+    description: Choose the closest match.
+    options:
+    - paths
+    - prerequisites
+    - assessments
+    - Repository documentation
+  validations:
+    required: true
+- type: textarea
+  id: context
+  attributes:
+    label: Problem and impact
+    description: Who is affected and why?
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Steps to reproduce
+    description: Include the path and relevant conditions.
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: Expected result
+    description: Walk the path from its entry requirements, check for circular prerequisites and apply the assessment to a sample answer.
+  validations:
+    required: true
+- type: textarea
+  id: observed
+  attributes:
+    label: Observed result
+    description: Use a sanitized example.
+  validations:
+    required: true
